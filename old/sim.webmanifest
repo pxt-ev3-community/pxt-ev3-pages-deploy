@@ -1,0 +1,19 @@
+{
+    "lang": "en",
+    "dir": "ltr",
+    "name": "BrickCode",
+    "short_name": "lego",
+    "background_color": "#FAFAFA",
+    "icons": [
+        {
+            "src": "/old/docs/static/icons/android-chrome-192x192.png",
+            "sizes": "192x192",
+            "types": "image/png"
+        }
+    ],
+    "scope": "/",
+    "start_url": "/",
+    "display": "fullscreen",
+    "orientation": "any",
+    "theme_color": "#0089BF"
+}

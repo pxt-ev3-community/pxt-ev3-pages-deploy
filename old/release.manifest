@@ -1,0 +1,71 @@
+CACHE MANIFEST
+
+CACHE:
+/old/semantic.js
+/old/main.js
+/old/pxtapp.js
+/old/typescript.js
+/old/marked/marked.min.js
+/old/highlight.js/highlight.pack.js
+/old/jquery.js
+/old/pxtlib.js
+/old/pxtcompiler.js
+/old/pxtpy.js
+/old/pxteditor.js
+/old/pxtsim.js
+/old/pxtembed.js
+/old/pxtworker.js
+/old/pxtweb.js
+/old/blockly.css
+/old/semantic.css
+/old/rtlsemantic.css
+
+
+/old/editor.js
+/old/fieldeditors.js
+
+# blockly
+/old/blockly/media/sprites.png
+/old/blockly/media/click.mp3
+/old/blockly/media/disconnect.wav
+/old/blockly/media/delete.mp3
+
+# monaco; keep in sync with webapp/public/index.html
+/old/vs/loader.js
+/old/vs/base/worker/workerMain.js
+/old/vs/basic-languages/bat/bat.js
+/old/vs/basic-languages/cpp/cpp.js
+/old/vs/basic-languages/python/python.js
+/old/vs/basic-languages/typescript/typescript.js
+/old/vs/basic-languages/markdown/markdown.js
+/old/vs/editor/editor.main.css
+/old/vs/editor/editor.main.js
+/old/vs/editor/editor.main.nls.js
+/old/vs/language/json/jsonMode.js
+/old/vs/language/json/jsonWorker.js
+/old/vs/language/typescript/tsMode.js
+/old/vs/language/typescript/tsWorker.js
+
+# charts
+/old/smoothie/smoothie_compressed.js
+/old/images/Bars_black.gif
+
+# gifjs
+/old/gifjs/gif.js
+
+# ai
+/old/ai.0.js
+
+/old/worker.js
+/old/monacoworker.js
+
+# ver Tue May 26 2026 21:59:58 GMT+0300 (Eastern European Summer Time)
+
+# target
+/old/docs/static/icons/android-chrome-192x192.png
+/old/docs/static/hero.png
+
+/old/target.js
+
+NETWORK:
+*
